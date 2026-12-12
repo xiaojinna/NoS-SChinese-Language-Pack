@@ -33,6 +33,10 @@
 "achievement.graffiti.common1.goal" : "使用一次涂鸦。"
 "achievement.graffiti.common1.flavor" : "“不被认可的艺术行为。”"
 
+"achievement.graffiti.common2.title" : "无名艺术"
+"achievement.graffiti.common2.goal" : "累计涂鸦100次。"
+"achievement.graffiti.common2.splitted.0" : "无名"
+
 "achievement.graffiti.challenge.title" : "垃圾桶中的遗憾"
 "achievement.graffiti.challenge.goal" : "在有玩家拥有“临终遗言”附加能力的对局中，<br>且该附加能力已经触发的情况下全员存活并获胜。"
 "achievement.graffiti.challenge.cond" : "提示：至少有1人，除自己以外。"

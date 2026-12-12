@@ -20,6 +20,7 @@
 "options.role.raider.axeSize" : "斧头大小"
 "options.role.raider.axeSpeed" : "斧头飞行速度"
 "options.role.raider.canKillImpostor" : "可以击杀伪装者"
+"options.role.raider.canKillInvisiblePlayer" : "可以击杀隐身玩家"
 
 # Game
 
@@ -55,3 +56,6 @@
 "achievement.raider.challenge.flavor" : "左手拿酒，右手持斧，跳着小舞。"
 "achievement.raider.challenge.splitted.0" : "飞天的"
 "achievement.raider.challenge.splitted.2" : "神斧"
+
+"achievement.raider.common2.title" : "你以为你能逃得掉吗"
+"achievement.raider.common2.goal" : "使用斧头累计击杀10次不在视野内玩家。"

@@ -40,11 +40,16 @@
 
 # Stats
 
+"stats.amalgam.fused" : "融合能力次数"
 
 # Titles
 
 "achievement.amalgam.common1.title" : "新生"
 "achievement.amalgam.common1.goal" : "获得第二个能力。"
+
+"achievement.amalgam.common2.title" : "多才多艺"
+"achievement.amalgam.common2.goal" : "累计融合50个能力。"
+"achievement.amalgam.common2.splitted.0" : "多才多艺"
 
 "achievement.amalgam.challenge.title" : "究极融合生命体"
 "achievement.amalgam.challenge.goal" : "同时获得两个以上融合职业中的挑战成就。"

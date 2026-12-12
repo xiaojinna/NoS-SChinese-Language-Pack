@@ -66,6 +66,13 @@
 "certification.unmatchedVanilla" : "不匹配Among Us版本"
 "certification.unmatchedVanilla.detail" : "该玩家的Among Us版本与主持人不同。<br>请确保相同的版本。"
 "certification.unmatchedVanilla.client" : "该Among Us版本与主持人不同。<br>请确保相同的版本。"
+"installationStatus.description" : "模组的导入情况与主持人不一致。<br>如果想在此大厅参加游戏，请联系主持人确认模组准确性。"
+"installationStatus.item" : "不匹配项目"
+"installationStatus.host" : "主持人的版本"
+"installationStatus.local" : "你的版本"
+"installationStatus.amongUs" : "Among Us"
+"installationStatus.nos" : "NoS"
+"installationStatus.notInstalled" : "未导入"
 
 # Versions
 
@@ -190,6 +197,8 @@
 
 "stats.ui.title" : "统计"
 "stats.ui.caption" : "*从 v2.13 （2024/12/25发布）的游戏数据进行统计。"
+"stats.unit.second" : "秒"
+"stats.unit.distance" : "米"
 "stats.group.kill" : "击杀数"
 "stats.group.death" : "死亡数"
 "stats.group.game" : "对局"
@@ -265,3 +274,5 @@
 "ui.warning.unrecommendedResolution" : "为了您的体验，请使用高宽比为16:9的图像分辨率。"
 "ui.error.failedToSearchRoom" : "以下区域未找到对应房间："
 "ui.error.quickStart.cannotStart" : "玩家数不足，无法开始！"
+"ui.lobby.randomMap" : "随机地图"
+"ui.debug.noGameRequested" : "已受理终止游戏请求。<br>请稍等片刻，直至游戏场景加载结束。"

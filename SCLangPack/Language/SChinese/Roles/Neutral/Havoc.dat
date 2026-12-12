@@ -40,8 +40,8 @@
  
 # Stats
  
-"stats.label.devour" : "啃食尸体次数"
-"stats.label.havoc" : "使用嚎鸣次数"
+"stats.havoc.devour" : "啃食尸体次数"
+"stats.havoc.havoc" : "使用嚎鸣次数"
  
 # Titles
  

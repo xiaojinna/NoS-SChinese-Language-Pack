@@ -13,3 +13,8 @@
 # UI
 
 # Status
+
+"stats.niceSwapper.swap" : "交换得票次数"
+"stats.niceSwapper.swapExile" : "交换对象放逐次数"
+"stats.evilSwapper.swap" : "交换得票次数"
+"stats.evilSwapper.swapExile" : "交换对象放逐次数"

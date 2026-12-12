@@ -1,0 +1,58 @@
+# Assignable
+ 
+"role.nemesis.name" : "末日赌怪"
+"role.nemesis.short" : "末"
+"role.nemesis.blurb" : "末日操盘手"
+ 
+# Document
+ 
+"role.nemesis.doc" : "末日赌怪需要在会议中成功猜测一定数量的职业来达成胜利。<br>猜错达到一定次数就会死亡。"
+"role.nemesis.winCond" : "成功猜测<var>%NUM%</var>次获胜。"
+ 
+# Options
+ 
+"options.role.nemesis.detail" : "末日赌怪需要在会议中成功猜测一定数量的职业来达成胜利。"
+"options.role.nemesis.numOfGuessToWin" : "胜利所需成功猜测次数"
+"options.role.nemesis.numOfGuessPerMeeting" : "每回合猜测次数"
+"options.role.nemesis.numOfMissAllowed" : "允许失误次数"
+"options.role.nemesis.disableGuessAfterMiss" : "失误后仍可猜测"
+ 
+# Game
+ 
+"role.nemesis.leftGuess" : "胜利所需成功猜测次数"
+"role.nemesis.leftMiss" : "剩余容错次数"
+"role.nemesis.missed" : "%PLAYER%并不是%ROLE%！"
+"role.nemesis.taskText" : "成功完成猜测"
+ 
+# Stats
+ 
+"stats.nemesis.guess" : "猜测次数"
+"stats.nemesis.misguess" : "猜测失误次数"
+
+# Titles
+ 
+"achievement.nemesis.common1.title" : "见证未来"
+"achievement.nemesis.common1.goal" : "成功进行一次推测。"
+
+"achievement.nemesis.another1.title" : "偏见的信心"
+"achievement.nemesis.another1.goal" : "推测失败并死亡。"
+"achievement.nemesis.another1.splitted.2" : "本来"
+
+"achievement.nemesis.challenge.title" : "毫不迟疑的末日"
+"achievement.nemesis.challenge.goal" : "在有其他赌怪的对局中，只有自己成功推测并获胜。"
+"achievement.nemesis.challenge.cond" : "提示：即使存在推测失败的玩家也不影响获取。"
+"achievement.nemesis.challenge.splitted.0" : "毫不迟疑的"
+
+# Team
+ 
+"end.detail.nemesis.win" : "末日赌怪胜利"
+ 
+"teams.nemesis" : "末日赌怪"
+"end.nemesis" : "末日赌怪%EXTRA%胜利"
+ 
+# Document
+ 
+"document.tip.winCond.teams.nemesis" : "末日赌怪"
+ 
+"document.tip.winCond.nemesis.title" : "特殊胜利"
+"document.tip.winCond.nemesis" : "成功猜测<var>%NUM%</var>次获胜。"

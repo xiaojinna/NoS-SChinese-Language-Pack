@@ -27,6 +27,8 @@
 "button.label.vital" : "生命监测装置"
 
 # Stats
+"stats.doctor.portableVitalTime" : "生命监测装置使用时长"
+"stats.doctor.witness" : "目睹死亡瞬间次数"
 
 # Titles
 
@@ -38,3 +40,7 @@
 "achievement.doctor.challenge.cond" : "提示：初始时间在10秒以下+任务充能2秒以下"
 "achievement.doctor.challenge.flavor" : "“又多了一个。”—来自白衣者无奈独白"
 "achievement.doctor.challenge.splitted.1" : "这样"
+
+"achievement.doctor.common2.title" : "不应该先看人吗"
+"achievement.doctor.common2.goal" : "累计使用生命监测装置100秒。"
+"achievement.doctor.common2.flavor" : "“医生，哪里不对吗？”"

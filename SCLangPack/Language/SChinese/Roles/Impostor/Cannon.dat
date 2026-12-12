@@ -40,6 +40,7 @@
 
 "stats.cannon.fire" : "空气炮使用次数"
 "stats.cannon.players" : "击飞玩家数量"
+"stats.cannon.mark" : "标记使用次数"
 
 # Titles
 

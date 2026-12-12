@@ -40,6 +40,7 @@
 
 "stats.busker.pseudocide" : "使用假死次数"
 "stats.busker.missed" : "复活失败次数"
+"stats.busker.pseudocideDistance" : "假死期间移动距离"
 
 # Titles
 
@@ -56,3 +57,7 @@
 "achievement.busker.challenge.cond" : "提示：报告自身尸体跟使用紧急按钮不算"
 "achievement.busker.challenge.flavor" : "“只有刺激才能保证心脏的跳动。”—没有署名的回忆录"
 "achievement.busker.challenge.splitted.1" : "激动"
+
+"achievement.busker.common2.title" : "那可不是魔术吧"
+"achievement.busker.common2.goal" : "假死期间累计移动100米。"
+"achievement.busker.common2.flavor" : "“不对吧？怎么想都不可能对吧！”"

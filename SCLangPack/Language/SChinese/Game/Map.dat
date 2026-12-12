@@ -24,6 +24,7 @@
 "location.skeld.commsAccess" : "通讯室上方通道"
 "location.skeld.rightAccess" : "右方通道"
 "location.skeld.weaponsAccess" : "舰载武器室左方通道"
+"location.skeld.hallway" : "通道"
 
 # MIRA HQ
 
@@ -42,6 +43,7 @@
 "location.mira.rendezvous" : "集合点"
 "location.mira.storage" : "库房"
 "location.mira.launchpad" : "发射台"
+"location.mira.hallway" : "通道"
 
 # Polus
 
@@ -80,6 +82,7 @@
 "location.polus.reactorRight.short" : "右侧抗震稳定器"
 "location.polus.officeBuilding" : "办公室屋内"
 "location.polus.outside" : "屋外"
+"location.polus.hallway" : "通道"
 
 # The Airship
 

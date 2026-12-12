@@ -32,6 +32,9 @@
 # UI
 
 "button.label.drill" : "钻头"
+"ui.action.gimlet.drill" : "变身成钻头进行冲撞攻击。"
+"role.gimlet.soundRange" : "螺旋人：<color=white>音效传播范围</color>"
+"role.gimlet.drillSize" : "螺旋人：<color=white>钻头碰撞体积</color>"
 
 # Status
 
@@ -40,9 +43,8 @@
 # Stats
 
 "stats.gimlet.drill" : "钻头使用次数"
-"ui.action.gimlet.drill" : "变身成钻头进行冲撞攻击。"
-"role.gimlet.soundRange" : "螺旋人：<color=white>音效传播范围</color>"
-"role.gimlet.drillSize" : "螺旋人：<color=white>钻头碰撞体积</color>"
+"stats.gimlet.frictionDistance" : "蹭墙移动距离"
+"stats.gimlet.drillDistance" : "突进移动距离"
 
 # Titles
 

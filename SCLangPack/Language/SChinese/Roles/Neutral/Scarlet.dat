@@ -52,6 +52,7 @@
 # Stats
 
 "stats.scarlet.kept" : "指定备胎次数"
+"stats.scarlet.command" : "号召使用次数"
 
 # Titles
 

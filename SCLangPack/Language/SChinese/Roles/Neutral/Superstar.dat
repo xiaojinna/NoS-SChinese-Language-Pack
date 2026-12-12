@@ -1,0 +1,86 @@
+# Assignable
+ 
+"role.superstar.name" : "超级巨星"
+"role.superstar.short" : "超"
+"role.superstar.blurb" : "世界为我闪耀"
+ 
+# Document
+ 
+"role.superstar.doc" : "超级巨星可以通过跳舞为玩家提供效果。"
+"role.superstar.winCond" : "进行<var>%NUM%</var>次完整的跳舞。"
+"role.superstar.ability.title" : "固有能力【超级舞台】"
+"role.superstar.ability.main" : "超级巨星可以通过轻微来回左右摇摆身体就行跳舞。<br>每持续跳<var>%TIME%</var>秒，就会向附近的玩家提供一个相同的随机效果。"
+"role.superstar.ability.dance" : "<title>跳舞</title>通过轻微来回左右摇摆身体进行执行。点击按钮或使用绑定键都<b>无法执行</b>。<br>持续摇摆身体直至计时器涨满后，就会对附近玩家施加相同的随机效果。"
+ 
+# Options
+ 
+"options.role.superstar.detail" : "超级巨星可以通过跳舞为玩家提供效果。"
+"options.role.superstar.danceDuration" : "跳舞持续时间"
+"options.role.superstar.danceCoolDown" : "跳舞冷却时间"
+"options.role.superstar.numOfDancesToWin" : "胜利所需完成舞蹈次数"
+"options.role.superstar.group.speedUp" : "加速效果设定"
+"options.role.superstar.speedUp.duration" : "效果持续时间"
+"options.role.superstar.speedUp.ratio" : "移动速度倍率"
+"options.role.superstar.group.speedDown" : "减速效果设定"
+"options.role.superstar.speedDown.duration" : "效果持续时间"
+"options.role.superstar.speedDown.ratio" : "移动速度倍率"
+"options.role.superstar.group.vision" : "视野效果设定"
+"options.role.superstar.vision.duration" : "效果持续时间"
+"options.role.superstar.vision.ratio" : "视野范围"
+"options.role.superstar.group.flip" : "翻转效果设定"
+"options.role.superstar.flip.duration" : "效果持续时间"
+"options.role.superstar.group.morph" : "变身效果设定"
+"options.role.superstar.morph.duration" : "效果持续时间"
+"options.role.superstar.group.screen" : "视感效果设定"
+"options.role.superstar.screen.duration" : "效果持续时间"
+"options.role.superstar.screen.ratio" : "视感范围"
+"options.role.superstar.group.mosaic" : "失焦效果设定"
+"options.role.superstar.mosaic.duration" : "效果持续时间"
+"options.role.superstar.mosaic.strength" : "失焦强度"
+ 
+# Game
+ 
+"role.superstar.taskText" : "成功完成舞蹈"
+
+# UI
+"ui.action.superstar.pause" : "按下按钮期间，无论是否在跳舞都不会增长进度。"
+
+# Stats
+ 
+"stats.superstar.dance" : "完成舞蹈次数"
+ 
+# Titles
+ 
+"achievement.superstar.common1.title" : "巨星降临"
+"achievement.superstar.common1.goal" : "在一次任务阶段内完成3次舞蹈。"
+ 
+"achievement.superstar.common2.title" : "生命舞动"
+"achievement.superstar.common2.goal" : "通过舞蹈在一局游戏中触发所有效果。"
+ 
+"achievement.superstar.another1.title" : "早期行为艺术"
+"achievement.superstar.another1.goal" : "第一次使用舞蹈后进入会议被驱逐或被赌杀。"
+"achievement.superstar.another1.flavor" : "“是巨星！我的天呐！”"
+"achievement.superstar.another1.splitted.2" : "早期"
+ 
+"achievement.superstar.common3.title" : "世界大舞台"
+"achievement.superstar.common3.goal" : "累计完成舞蹈50次"
+"achievement.superstar.common3.splitted.2" : "环游"
+ 
+"achievement.superstar.challenge.title" : "银河巨星圈"
+"achievement.superstar.challenge.goal" : "除自身以外有5人以上进行舞蹈，且有5人以上目击到自己的舞蹈。"
+"achievement.superstar.challenge.flavor" : "“整个银河都在围着他转动！”"
+"achievement.superstar.challenge.splitted.0" : "银河"
+ 
+# Team
+ 
+"end.detail.superstar.win" : "超级巨星胜利"
+ 
+"teams.superstar" : "超级巨星"
+"end.superstar" : "超级巨星%EXTRA%胜利"
+ 
+# Document
+ 
+"document.tip.winCond.teams.superstar" : "超级巨星"
+ 
+"document.tip.winCond.superstar.title" : "特殊胜利"
+"document.tip.winCond.superstar" : "成功完成指定次数的舞蹈。"

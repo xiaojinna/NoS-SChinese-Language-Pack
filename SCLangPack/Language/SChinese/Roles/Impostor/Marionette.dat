@@ -50,6 +50,7 @@
 
 "stats.marionette.decoy" : "放置木偶次数"
 "stats.marionette.swap" : "与木偶交换次数"
+"stats.marionette.swapDistance" : "通过交换位置产生的总移动距离"
 
 # Titles
 

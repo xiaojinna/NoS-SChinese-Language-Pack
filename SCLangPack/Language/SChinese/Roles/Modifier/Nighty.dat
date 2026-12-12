@@ -27,6 +27,8 @@
 
 # Stats
 
+"stats.nighty.bombPlaced" : "安眠地雷放置次数"
+"stats.nighty.bombFired" : "安眠地雷发动次数"
 
 # Titles
 
@@ -37,3 +39,10 @@
 "achievement.nighty.challenge.title" : "安眠之夜"
 "achievement.nighty.challenge.goal" : "使用安眠地雷累计触发8次，且有8名玩家以不同的死因死亡。<br>所有伪装者都存活，并且获胜。"
 "achievement.nighty.challenge.cond" : "条件：2个伪装者以上"
+"achievement.nighty.challenge.splitted.0" : "安眠夜"
+ 
+"achievement.nighty.common2.title" : "睡觉咯"
+"achievement.nighty.common2.goal" : "累计发动50次安眠地雷。"
+"achievement.nighty.common2.flavor" : "“睡吧，忘掉烦恼与忧愁。”"
+"achievement.nighty.common2.splitted.0" : "睡觉"
+ 

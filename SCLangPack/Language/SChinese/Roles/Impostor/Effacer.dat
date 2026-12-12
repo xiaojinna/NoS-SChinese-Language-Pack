@@ -29,6 +29,9 @@
 # Stats
 
 "stats.effacer.efface" : "擦除玩家次数"
+"stats.effacer.effaceImpostor" : "擦除伪装者次数"
+"stats.effacer.effaceNonImpostor" : "擦除非伪装者次数"
+"stats.effacer.effaceSpy" : "擦除卧底次数"
 
 # Titles
 

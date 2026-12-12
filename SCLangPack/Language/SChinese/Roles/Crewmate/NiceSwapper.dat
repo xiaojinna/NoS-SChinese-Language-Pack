@@ -10,6 +10,7 @@
 "role.niceSwapper.doc" : "正义的换票师可以在会议中交换其他玩家的得票。"
 "role.niceSwapper.ability.title" : "固有能力【换票】"
 "role.niceSwapper.ability.main" : "在会议中选择两名玩家并在会议结算阶段交换两人的票数。"
+"role.niceSwapper.tips" : "・当对局中存在多个换票师时，双方的交换请求都会被接受。<br>　如果两名换票师的交换目标相同，交换结果会直接抵消。"
 
 # Options
 

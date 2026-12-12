@@ -26,3 +26,12 @@
 # Status
 
 "state.trapped" : "落陷"
+
+"stats.niceTrapper.placeAccel" : "加速陷阱放置次数"
+"stats.niceTrapper.placeDecel" : "减速陷阱放置次数"
+"stats.niceTrapper.placeComm" : "感知陷阱放置次数"
+"stats.niceTrapper.detect" : "感知陷阱触发次数"
+"stats.evilTrapper.placeAccel" : "加速陷阱放置次数"
+"stats.evilTrapper.placeDecel" : "减速陷阱放置次数"
+"stats.evilTrapper.placeKill" : "杀人陷阱放置次数"
+"stats.evilTrapper.killTrap" : "杀人陷阱触发次数"

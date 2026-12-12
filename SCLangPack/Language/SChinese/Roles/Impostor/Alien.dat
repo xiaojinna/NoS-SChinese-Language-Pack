@@ -32,6 +32,8 @@
 
 # Stats
 
+"stats.alien.invalidate" : "无效终端使用次数"
+"stats.alien.emi" : "E.M.I.使用次数"
 
 # Titles
 

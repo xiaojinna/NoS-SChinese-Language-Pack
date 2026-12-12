@@ -21,12 +21,19 @@
 
 # Stats
 
+"stats.noisemaker.reported" : "尸体被报告次数"
+"stats.noisemaker.alert" : "警报触发次数"
 
 # Titles
 
 "achievement.noisemaker.common1.title" : "神经过敏"
 "achievement.noisemaker.common1.goal" : "死亡后触发技能。"
 "achievement.noisemaker.common1.flavor" : "“在死亡之后的警示他人”—《飞船安全法则》节选"
+
+"achievement.noisemaker.common2.title" : "大人不要杀我"
+"achievement.noisemaker.common2.goal" : "自身尸体累计被报告20次。"
+"achievement.noisemaker.common2.splitted.0" : "大人"
+"achievement.noisemaker.common2.splitted.2" : "不要"
 
 "achievement.noisemaker.challenge.title" : "苦肉计"
 "achievement.noisemaker.challenge.goal" : "被击杀后，击杀者在会议中被驱逐。"

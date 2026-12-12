@@ -57,3 +57,8 @@
 "achievement.oracle.challenge.title" : "我们的见解"
 "achievement.oracle.challenge.goal" : "占卜过的伪装者中至少有1名船员结果中有伪装者，<br>且不驱逐一个船员（不含叛徒）的情况下获胜。"
 "achievement.oracle.challenge.splitted.0" : "我们的"
+
+"achievement.oracle.common2.title" : "窥探命运"
+"achievement.oracle.common2.goal" : "累计占卜20次。"
+"achievement.oracle.common2.flavor" : "“每个人都有自己的命运。”"
+"achievement.oracle.common2.splitted.2" : "窥探"

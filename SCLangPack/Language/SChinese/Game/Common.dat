@@ -1,7 +1,7 @@
 # No Team
 
 "end.gameEnd" : "游戏结束"
-"end.nogame" : "无效游戏"
+"end.nogame" : "终止游戏"
 
 "end.status.noWinners" : "无人胜利" 
 
@@ -73,7 +73,7 @@
 "help.search.tooManyResults" : "检索结果内容超过100条。仅显示前100条。"
 "help.search.config" : "点击跳转到该选项配置界面。"
 "help.command" : "指令"
-"help.command.nogame" : "无效游戏"
+"help.command.nogame" : "终止游戏"
 "help.command.quickStart" : "快速开始"
 "help.command.cancelStarting" : "取消开始"
 "help.command.console" : "指令终端"
@@ -97,5 +97,6 @@
 "button.label.suicide" : "自尽"
 "button.label.fixPos" : "脱离卡点"
 "button.label.mobile.switch" : "切换"
+"mobile.options.joystickOnly" : "在NoS中只能使用摇杆。"
 "button.label.afk" : "挂机"
 "button.label.scan" : "扫描"

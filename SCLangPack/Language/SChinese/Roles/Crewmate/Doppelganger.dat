@@ -34,6 +34,9 @@
 "ui.action.doppelganger.despawn" : "消除分身。"
 
 # Stats
+"stats.doppelganger.summon" : "召唤分身次数"
+"stats.doppelganger.swapDistance" : "通过交换位置产生的总移动距离"
+"stats.doppelganger.swap" : "交换位置次数"
 
 # Titles
 
@@ -48,3 +51,7 @@
 "achievement.doppelganger.challenge.cond" : "提示：完成任务时，所有船员剩余任务量超过4个。"
 "achievement.doppelganger.challenge.splitted.0" : "最佳的"
 "achievement.doppelganger.challenge.splitted.2" : "拍档"
+
+"achievement.doppelganger.common2.title" : "到底哪个是真的"
+"achievement.doppelganger.common2.goal" : "与分身交换位置累计100米。"
+"achievement.doppelganger.common2.flavor" : "“在这边，往哪去呢。”"

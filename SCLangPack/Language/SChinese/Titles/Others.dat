@@ -40,6 +40,26 @@
 "achievement.challenge.crewmate.title" : "寂静的世界"
 "achievement.challenge.crewmate.goal" : "所有人都存活，然后任务获胜。"
 
+"achievement.manyNegativeEffects.title" : "苦难重奏"
+"achievement.manyNegativeEffects.goal" : "同时受到4种以上的负面效果。"
+ 
+"achievement.collector.challenge1.title" : "真本领"
+"achievement.collector.challenge1.goal" : "累计获得20个不同的挑战成就。"
+ 
+"achievement.collector.challenge2.title" : "初入极致"
+"achievement.collector.challenge2.goal" : "累计获得50个不同的挑战成就。"
+ 
+"achievement.collector.challenge3.title" : "极致挑战者"
+"achievement.collector.challenge3.goal" : "累计获得100个不同的挑战成就。"
+ 
+"achievement.collector.silver.title" : "白银收藏家"
+"achievement.collector.silver.goal" : "累计获得100个不同的银杯成就。"
+"achievement.collector.silver.splitted.0" : "白银"
+ 
+"achievement.collector.gold.title" : "黄金收藏家"
+"achievement.collector.gold.goal" : "累计获得100个不同的金杯成就。"
+"achievement.collector.gold.splitted.0" : "黄金"
+
 "achievement.speedAttribute.title" : "是好是坏"
 "achievement.speedAttribute.goal" : "同时受到加速和减速的效果。"
 
@@ -129,3 +149,8 @@
 "achievement.costume.partyCamo.cond" : "提示：至少3个人以上在一起。"
 "achievement.costume.partyCamo.flavor" : "无论如何，至少在这轮活下来了。"
 "achievement.costume.partyCamo.splitted.1" : "☆"
+
+"achievement.costume.boy.title" : "胸怀大志"
+"achievement.costume.boy.goal" : "使用男性装扮，并以船员胜利结束游戏，同时让两名非船员阵营玩家获得追加胜利。"
+"achievement.costume.boy.cond" : "提示：要让至少一名伪装者阵营玩家获胜，并且自身是船员阵营。"
+"achievement.costume.boy.splitted.0" : "少年郎"

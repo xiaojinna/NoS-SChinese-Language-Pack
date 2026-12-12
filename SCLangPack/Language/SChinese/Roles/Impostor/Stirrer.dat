@@ -45,6 +45,7 @@
 
 "stats.stirrer.stir" : "施幻使用次数"
 "stats.stirrer.sabo" : "制幻使用次数"
+"stats.stirrer.emergencySabo" : "假紧急破坏发动次数"
 
 # Titles
 
@@ -56,3 +57,6 @@
 "achievement.stirrer.challenge.cond" : "提示：破坏任务3个以下且施幻冷却在10秒以上"
 "achievement.stirrer.challenge.splitted.0" : "虚伪的"
 "achievement.stirrer.challenge.splitted.2" : "北斗七星"
+
+"achievement.stirrer.common2.title" : "扰乱"
+"achievement.stirrer.common2.goal" : "累计发动假紧急破坏30次。"

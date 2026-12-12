@@ -53,6 +53,7 @@
 "stats.collator.collating" : "样本对照次数"
 "stats.collator.matched" : "样本匹配次数"
 "stats.collator.unmatched" : "样本不匹配次数"
+"stats.collator.sample" : "样本采集次数"
 
 # Titles
 

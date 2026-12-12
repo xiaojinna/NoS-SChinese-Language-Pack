@@ -22,6 +22,12 @@
 "options.role.jester.task" : "胜利所需完成任务数量"
 "options.role.jester.perk" : "特技玩具袋"
 "options.role.jester.numOfPerks" : "专属特技栏位数量"
+"options.role.jester.randomPerk" : "随机分配特技"
+"options.role.jester.onlyPlantPerks" : "仅出现指定特技"
+"options.role.jester.perkEnabled.sniperIcon.detail" : "在不存在狙击手的游戏中时，无论设定如何都无法获得。"
+"options.role.jester.perkEnabled.raiderEvidence.detail" : "在不存在强盗的游戏中时，无论设定如何都无法获得。"
+"options.role.jester.perkEnabled.fakeBubblegun.detail" : "在不存在泡泡枪手的游戏中时，无论设定如何都无法获得。"
+"options.role.jester.perkEnabled.decelTrap.detail" : "在不存在陷阱师的游戏中时，无论设定如何都无法获得。"
 "options.role.jester.group.perk" : "特技玩具袋设定"
 
 # Game
@@ -35,6 +41,7 @@
 
 # Stats
 
+"stats.jester.perk" : "获得特技次数"
 
 # Titles
 

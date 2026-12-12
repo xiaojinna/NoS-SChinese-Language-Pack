@@ -39,6 +39,10 @@
 "achievement.jackal.challenge.flavor" : "鲜血，杀戮，使我沸腾！"
 "achievement.jackal.challenge.splitted.0" : "腥风血雨"
 
+"achievement.jackal.common2.title" : "好好相处"
+"achievement.jackal.common2.goal" : "与伪装者获得相同得票，从而免除放逐。"
+"achievement.jackal.common2.cond" : "提示：双方得票相同。"
+
 # Team
 
 "end.detail.jackal.win" : "豺狼胜利"

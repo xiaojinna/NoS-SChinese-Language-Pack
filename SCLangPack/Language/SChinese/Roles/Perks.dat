@@ -45,7 +45,7 @@
 "perk.decelTrap.detail" : "使用后在原地放置一个减速陷阱。<br>安放后，在会议结束时生效。"
 
 "perk.taskReduction.name" : "算计"
-"perk.taskReduction.detail" : "减少一个任务。<br>如果完成了所有任务，那么则无效。"
+"perk.taskReduction.detail" : "减少一个任务。<br>如果完成了没有普通船员任务，那么则无效。"
 
 "perk.ventRelocate.name" : "搬迁"
 "perk.ventRelocate.detail" : "可以移动一次通风口。<br>使用后抓住通风口并可以在%D%秒期间拖动通风口。<br>持续时间结束或再次使用，将释放通风口在当前位置。"
@@ -73,7 +73,7 @@
 "perk.doubleVote.detail" : "除跳过、不投票、投0票以外。<br>投票数翻一倍。"
 
 "perk.handOfMercy.name" : "摸头杀"
-"perk.handOfMercy.detail" : "抚摸目标玩家。<br>若为船员阵营，则每抚摸3名不同的玩家，任务进度就会推进。<br>此特技有%CD%秒冷却。"
+"perk.handOfMercy.detail" : "抚摸目标玩家的头。<br>若为船员阵营，则每抚摸3名不同的玩家，任务进度就会推进。<br>此特技有%CD%秒冷却。"
 
 "perk.monowayX.name" : "风向标-赤"
 "perk.monowayX.detail" : "激活后，在%D%秒内只能上下移动。<br>该技能有%CD%秒冷却。<br>冷却时间仅在行动阶段进行，会议期间会停止计时。"

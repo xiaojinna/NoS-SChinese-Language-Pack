@@ -10,6 +10,7 @@
 "options.map.group.footstep" : "其他玩家脚步声设定"
 "options.map.group.teleporter" : "传送宝石相关设定"
 "options.map.group.flip" : "翻转地图相关设定"
+"options.map.group.randomMap" : "随机地图相关设定"
 
 # Options
 
@@ -36,6 +37,8 @@
 "options.map.canHearOthersFootstep" : "可以听到其他玩家脚步声"
 "options.map.othersFootstepRange" : "脚步声传播范围"
 "options.map.hideFarKiller" : "远程击杀不显示凶手"
+"options.map.randomMap" : "随机地图"
+"options.map.randomMap.detail" : "游戏开始时，地图将会随机。"
 
 # Map Customization
 

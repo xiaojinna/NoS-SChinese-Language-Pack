@@ -31,6 +31,7 @@
 "options.role.sniper.aimAssist.detail" : "开启后，可以获得指向玩家的辅助线（这个辅助线可能会影响平衡）。"
 "options.role.sniper.delayInAimAssistActivation" : "辅助瞄准激活时间"
 "options.role.sniper.canKillImpostor" : "可以击杀伪装者"
+"options.role.sniper.canKillInvisiblePlayer" : "可以击杀隐身玩家"
 
 # Game
 
@@ -65,8 +66,8 @@
 "achievement.sniper.another1.goal" : "使用狙击枪之后在会议中被赌杀或被驱逐"
 
 "achievement.sniper.common2.title" : "弹无虚发"
-"achievement.sniper.common2.goal" : "狙杀一名飞在天上的玩家"
-"achievement.sniper.common2.cond" : "提示：需要借助气动者的能力。"
+"achievement.sniper.common2.goal" : "狙杀一名正在使用钩索或被空气炮击飞的玩家"
+"achievement.sniper.common2.cond" : "提示：钩索师的固有能力或特技在的钩索枪；空气炮手的固有能力。"
 "achievement.sniper.common2.splitted.0" : "弹无虚发"
 
 "achievement.sniper.challenge.title" : "百步穿杨"
